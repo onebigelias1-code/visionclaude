@@ -61,3 +61,5 @@ npm-debug.log*
 # Temporary
 tmp/
 *.tmp
+
+.claude/settings.local.json
